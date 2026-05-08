@@ -14,6 +14,10 @@ import {
   FaNodeJs,
   FaReact,
 } from "react-icons/fa";
+import Billing from "../assets/billing.jpg";
+import { Heart } from "lucide-react";
+import School from "../assets/school.jpg";
+import Ecomm from "../assets/ecomm.jpg";
 
 const Home = () => {
   return (
@@ -92,17 +96,17 @@ const Home = () => {
             </p>
             <p className="text-[#C4CFDE] font-bold text-4xl  pb-4">About Me</p>
             <p className="text-[#808792] font-medium tracking-[.05em] w-full lg:w-xl pb-6 md:text-base">
-              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eum in
-              eos saepe ipsa cupiditate accusantium voluptatibus quidem nam,
-              reprehenderit, et necessitatibus adipisci.Lorem ipsum dolor sit
-              amet, consectetur adipisicing elit. Eum in eos saepe ipsa
-              cupiditate accusantium voluptatibus quidem nam, reprehenderit, et
-              necessitatibus adipisci. Lorem ipsum dolor sit amet, consectetur
-              adipisicing elit. Eum in eos saepe ipsa cupiditate accusantium
-              voluptatibus quidem nam, reprehenderit, et necessitatibus
-              adipisci.Lorem ipsum dolor sit amet, consectetur adipisicing elit.
-              Eum in eos saepe ipsa cupiditate accusantium voluptatibus quidem
-              nam, reprehenderit, et necessitatibus adipisci.
+              I am a passionate MERN stack developer with experience building
+              web applications, dashboards, and management systems. I enjoy
+              working with React, Node.js, MongoDB, and Express to create
+              projects. I have developed school, hospital, employment, and E-commerce
+              management software while continuously improving my coding and
+              problem solving abilities. I am interested in Three.js designs,
+              backend APIs, and full stack development. My goal is to grow as a
+              software engineer, contribute to projects, and build reliable
+              digital solutions that create meaningful impact for users,
+              startups, and businesses across industries
+              day.
             </p>
             <button class="bg-gradient-to-br from-[#212428] to-[#16181c] shadow-[0_-2px_4px_rgba(255,255,255,0.1),0_2px_4px_#000] text-[#FF014F] font-medium py-2 px-4 rounded tracking-[.05em] cursor-pointer flex gap-1.5">
               <TbExternalLink size={22} /> VISIT MY ANOTHER ONE
@@ -219,7 +223,7 @@ const Home = () => {
 
         <div className="mt-6 grid grid-cols-1 md:grid-cols-4 lg:grid-cols-4 gap-6">
           {/* Card 1 */}
-          <div className="w-full h-auto rounded-2xl border-2 border-[#750023] p-4 md:p-6 shadow-lg hover:shadow-[#FF014F]/40 transition-all duration-300 hover:scale-105 bg-[#0f172a]">
+          <div className="w-full h-auto rounded-2xl border-2 border-[#750023] p-4 md:p-6 shadow-lg hover:shadow-[#FF014F]/40 transition-all duration-300 hover:scale-105 ">
             <div className="flex flex-col items-center justify-between text-center gap-4">
               {/* Icon Box */}
               <div className="w-20 h-20 flex items-center justify-center rounded-2xl bg-[#1e293b] border border-[#FF014F] shadow-md">
@@ -249,7 +253,7 @@ const Home = () => {
           </div>
 
           {/* Card 3 */}
-          <div className="w-full h-auto rounded-2xl border-2 border-[#750023] p-4 md:p-6 shadow-lg hover:shadow-[#FF014F]/40 transition-all duration-300 hover:scale-105 bg-[#0f172a]">
+          <div className="w-full h-auto rounded-2xl border-2 border-[#750023] p-4 md:p-6 shadow-lg hover:shadow-[#FF014F]/40 transition-all duration-300 hover:scale-105 ]">
             <div className="flex flex-col items-center justify-between text-center gap-4">
               {/* Icon Box */}
               <div className="w-20 h-20 flex items-center justify-center rounded-2xl bg-[#1e293b] border border-[#FF014F] shadow-md">
@@ -294,7 +298,7 @@ const Home = () => {
           </div>
 
           {/* Card 6 */}
-          <div className="w-full h-auto rounded-2xl border-2 border-[#750023] p-4 md:p-6 shadow-lg hover:shadow-[#FF014F]/40 transition-all duration-300 hover:scale-105 bg-[#0f172a]">
+          <div className="w-full h-auto rounded-2xl border-2 border-[#750023] p-4 md:p-6 shadow-lg hover:shadow-[#FF014F]/40 transition-all duration-300 hover:scale-105 ">
             <div className="flex flex-col items-center justify-between text-center gap-4">
               {/* Icon Box */}
               <div className="w-20 h-20 flex items-center justify-center rounded-2xl bg-[#1e293b] border border-[#FF014F] shadow-md">
@@ -324,7 +328,7 @@ const Home = () => {
           </div>
 
           {/* Card 8 */}
-          <div className="w-full h-auto rounded-2xl border-2 border-[#750023] p-4 md:p-6 shadow-lg hover:shadow-[#FF014F]/40 transition-all duration-300 hover:scale-105 bg-[#0f172a]">
+          <div className="w-full h-auto rounded-2xl border-2 border-[#750023] p-4 md:p-6 shadow-lg hover:shadow-[#FF014F]/40 transition-all duration-300 hover:scale-105 ">
             <div className="flex flex-col items-center justify-between text-center gap-4">
               {/* Icon Box */}
               <div className="w-20 h-20 flex items-center justify-center rounded-2xl bg-[#1e293b] border border-[#FF014F] shadow-md">
@@ -338,6 +342,125 @@ const Home = () => {
             </div>
           </div>
         </div>
+      </div>
+
+      <div className="lg:max-w-7xl bg-[#1E2024] m-auto mt-4 rounded-2xl shadow-[0_-2px_4px_rgba(255,255,255,0.1),0_2px_4px_#000] p-6">
+        <div>
+          <p className="text-[#C4CFDE] tracking-[.05em] text-center font-bold text-xl md:text-3xl">
+            Complete <span className="text-[#FF014F]">Project </span>
+          </p>
+        </div>
+
+        <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 place-items-center">
+          {/* Card 1 */}
+          <div
+            className="w-full max-w-[350px] rounded-[28px] p-5 md:p-7 border border-[#FF014F]
+    shadow-[0_0_15px_rgba(255,255,255,0.35)]
+    hover:shadow-[0_0_30px_rgba(255,1,79,0.35)]
+    transition-all duration-500"
+          >
+            {/* Image */}
+            <div className="overflow-hidden rounded-[20px] border-[#FF014F] border">
+              <img
+                src={Ecomm}
+                alt="gallery"
+                className="w-full h-[190px] object-cover hover:scale-105 transition-all duration-500"
+              />
+            </div>
+
+            {/* Category + Like */}
+            <div className="flex items-center justify-between mt-6">
+              <p className="text-[#FF014F] uppercase tracking-[2px] text-xs md:text-sm font-bold">
+                E-Commerce
+              </p>
+
+              <div className="flex items-center gap-2 text-[#D1D5DB] text-sm">
+                <Heart size={20} />
+                <span>80</span>
+              </div>
+            </div>
+
+            {/* Title */}
+            <h2 className="text-[#D1D5DB] text-lg md:text-[18px] leading-8 font-bold mt-6">
+              Modern e-comm platform for secure shopping, payments, orders, and
+              inventory.
+            </h2>
+          </div>
+
+          {/* Card 2 */}
+          <div
+            className="w-full max-w-[350px] rounded-[28px] p-5 md:p-7 border border-[#FF014F]
+    shadow-[0_0_15px_rgba(255,255,255,0.35)]
+    hover:shadow-[0_0_30px_rgba(255,1,79,0.35)]
+    transition-all duration-500"
+          >
+            {/* Image */}
+            <div className="overflow-hidden rounded-[20px] border-[#FF014F] border">
+              <img
+                src={School}
+                alt="gallery"
+                className="w-full h-[190px] object-cover hover:scale-105 transition-all duration-500"
+              />
+            </div>
+
+            {/* Category + Like */}
+            <div className="flex items-center justify-between mt-6">
+              <p className="text-[#FF014F] uppercase tracking-[2px] text-xs md:text-sm font-bold">
+                School Software
+              </p>
+
+              <div className="flex items-center gap-2 text-[#D1D5DB] text-sm">
+                <Heart size={20} />
+                <span>30</span>
+              </div>
+            </div>
+
+            {/* Title */}
+            <h2 className="text-[#D1D5DB] text-lg md:text-[18px] leading-8 font-bold mt-6">
+              Smart school management software for attendance, fees, exams,
+              students, and staff.
+            </h2>
+          </div>
+
+          {/* Card 3 */}
+          <div
+            className="w-full max-w-[350px] rounded-[28px] p-5 md:p-7 border border-[#FF014F]
+    shadow-[0_0_15px_rgba(255,255,255,0.35)]
+    hover:shadow-[0_0_30px_rgba(255,1,79,0.35)]
+    transition-all duration-500"
+          >
+            {/* Image */}
+            <div className="overflow-hidden rounded-[20px] border-[#FF014F] border">
+              <img
+                src={Billing}
+                alt="gallery"
+                className="w-full h-[190px] object-cover hover:scale-105 transition-all duration-500"
+              />
+            </div>
+
+            {/* Category + Like */}
+            <div className="flex items-center justify-between mt-6">
+              <p className="text-[#FF014F] uppercase tracking-[2px] text-xs md:text-sm font-bold">
+                Billing Software
+              </p>
+
+              <div className="flex items-center gap-2 text-[#D1D5DB] text-sm">
+                <Heart size={20} />
+                <span>60</span>
+              </div>
+            </div>
+
+            {/* Title */}
+            <h2 className="text-[#D1D5DB] text-lg md:text-[18px] leading-8 font-bold mt-6">
+              Modern billing software for fast invoicing, GST tracking,
+              inventory, and reports.
+            </h2>
+          </div>
+        </div>
+      </div>
+
+      <div className="lg:max-w-7xl text-center text-white bg-[#1E2024] m-auto mt-4 mb-4 rounded-2xl shadow-[0_-2px_4px_rgba(255,255,255,0.1),0_2px_4px_#000] p-4">
+        © 2026. All rights reserved by Debanjan Chatterjee
       </div>
     </>
   );
